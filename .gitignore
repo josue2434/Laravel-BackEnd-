@@ -1,0 +1,28 @@
+# Ignorar archivos y directorios comunes de Laravel
+/.phpunit.cache
+/node_modules
+/public/build
+/public/hot
+/public/storage
+/storage/*.key
+/vendor
+.env
+.phpunit.result.cache
+Homestead.json
+Homestead.yaml
+auth.json
+npm-debug.log
+yarn-error.log
+/.fleet
+/.idea
+/.vscode
+
+# Ignorar el enlace simbólico de storage pero permitir Images
+/public/storage
+
+# Ignorar el enlace simbólico de storage pero permitir imágenes por defecto
+/public/storage
+
+# Permitir específicamente las imágenes por defecto del sistema
+!/storage/app/public/images/
+!/storage/app/public/images/user-default-Image.svg
